@@ -9,6 +9,8 @@ Quick recap on changes to GTFS with non technical description
 # 🦜 In Discussion
 
 ## 🔥 Hottest Issue(s) on GH
+[Best Practice Suggestion: Permalink to GTFS feeds should be on same domain as the transit agency's main website #408](https://github.com/google/transit/issues/408)
+* Proposal to add additional language to the best practices/specification that says that a public transit operator should publish their permalinks to GTFS data on the same domain as their own website and not be exclusively using a vendor's website domain
 
 ## 📂 Open PRs
 [GTFS-Flex #388](https://github.com/google/transit/pull/388)
