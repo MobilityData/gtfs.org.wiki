@@ -1,1 +1,1 @@
-Visit [GTFS.org](gtfs.org) to learn more about GTFS
+This page is maintained by [MobilityData](https://mobilitydata.org/)
